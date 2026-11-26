@@ -26,19 +26,19 @@ public class MyVector {
 	public String toString() {
 		String vectorString = "<";
 		for (int i = 0; i < vector.length; i++) {
-			vectorString += vector[i];
+			vectorString = vectorString + vector[i];
 			if (i < vector.length - 1) {
-				vectorString += ",";
+				vectorString = vectorString + ",";
 			}
 		}
-		vectorString += ">";
+		vectorString = vectorString + ">";
 		return vectorString;
 	}
 
 	// public MyVector add(MyVector that)
 	public MyVector add(MyVector that) {
 		if (this.vector.length != that.vector.length) {
-			return new MyVector(); // Returns empty vector if dimensions don't match
+			return new MyVector();
 		}
 		int[] result = new int[this.vector.length];
 		for (int i = 0; i < this.vector.length; i++) {
@@ -50,7 +50,7 @@ public class MyVector {
 	// public int dotProduct(MyVector that)
 	public int dotProduct(MyVector that) {
 		if (this.vector.length != that.vector.length || this.vector.length == 0) {
-			return Integer.MIN_VALUE; // Returns Integer.MIN_VALUE if dimensions don't match
+			return Integer.MIN_VALUE;
 		}
 		int sum = 0;
 		for (int i = 0; i < this.vector.length; i++) {
@@ -58,10 +58,10 @@ public class MyVector {
 		}
 		return sum;
 	}
-	
-	///////////////////////////////////////////////////////
+
+	//////////////////////////////////////////////////////
 	// Please don't change anything in the main function //
-	///////////////////////////////////////////////////////
+	//////////////////////////////////////////////////////
 
 	public static void main(String[] args) {
 
@@ -98,7 +98,7 @@ public class MyVector {
 		System.out.println();
 		System.out.println("********************************************************");
 		System.out.println();
-		System.<noise>println("Next, let's test the add method:");
+		System.out.println("Next, let's test the add method:");
 
 		System.out.println(v1 + "+" + v2 + " = " + v1.add(v2)); // print <0,0,0>
 		System.out.println(v2 + "+" + v1 + " = " + v2.add(v1)); // print <0,0,0>
@@ -120,4 +120,4 @@ public class MyVector {
 		System.out.println(v4 + "." + v1 + " = " + v4.dotProduct(v1)); // print -2147483648
 
 	}
-}}
+}
