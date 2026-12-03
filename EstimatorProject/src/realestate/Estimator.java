@@ -1,3 +1,4 @@
+//Abiola Adekola, Chase Griffin, and Bishop-Adam Ajilogba
 package realestate;
 
 public class Estimator {
